@@ -1,0 +1,29 @@
+# Build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+*.bin
+*.elf
+*.hex
+*.map
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs
+*.log
+serial_log.txt
+
+# Config з敏感 даними (не комітити реальні токени)
+config.local.json
+secrets.h
